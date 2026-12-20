@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MiniFolio</title>
+    <link rel="stylesheet" href="style.css">
+    </head>
+<body>
+    <div id="container">
+        <h1>Srushti</h1>
+        <p id="about">Hi, I am learning <b>MERN Stack</b> Development </p>
+        <div id="skills">
+            <p class="skill">HTML</p>
+            <p class="skill">CSS</p>
+            <p class="skill">Javascript</p>
+        </div>
+        <div id="actions">
+            <button onclick="showAbout()">About Me</button>
+            <button onclick="showCert()">Certificates</button>
+            <button onclick="showContact()">Contact Me</button>
+            <button onclick="showProject()">Projects</button>
+        </div>
+        <div id="hidden"></div>  
+    </div>
+    <script>
+        let box = document.getElementById("hidden")
+        function showAbout()
+        {
+            box.style.display = "block";
+            box.innerText = "I am learning Computer Engineering"
+        }
+        function showCert()
+        {
+            box.style.display = "block";
+            box.innerText = "Java Full Stack Developer"
+        }
+        function showContact()
+        {
+            box.style.display = "block";
+            box.innerText = "srushti.devrukhkar07@gmail.com"
+        }
+        function showProject()
+        {
+            box.style.display = "block";
+            box.innerText = "Virtual Banking System"
+        }
+    </script>
+</body>
+</html>
